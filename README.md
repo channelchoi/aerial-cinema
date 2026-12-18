@@ -1,13 +1,13 @@
-# 航拍影院 · Aerial Cinema
+# Channel's 心流 · Aerial Cinema
 
 **让苹果的 4K 航拍，成为你的心流空间。**<br>
 **Turn Apple’s 4K aerials into a space for flow.**
 
-苹果自带的 4K 航拍实在太棒了。航拍影院把这些已经下载到 Mac 的城市、海岸与山川，变成安静、流动的全屏工作背景。让好风景物尽其用，也给专注留一个心流空间。
+苹果自带的 4K 航拍实在太棒了。Channel's 心流（原航拍影院）把这些已经下载到 Mac 的城市、海岸与山川，变成安静、流动的全屏工作背景。让好风景物尽其用，也给专注留一个心流空间。
 
 Apple’s 4K aerials deserve more screen time. Aerial Cinema turns the scenery already downloaded on your Mac into a quiet, moving backdrop for work. Let cities, coastlines, and landscapes drift across your screens—and give yourself a little space to find your flow.
 
-<img src="Resources/IconSource.png" width="144" alt="航拍影院 · Aerial Cinema">
+<img src="Resources/IconSource.png" width="144" alt="Channel's 心流 · Aerial Cinema">
 
 **[下载 Mac 版 · Download for Mac](https://github.com/channelchoi/aerial-cinema/releases/latest)** · [代码许可 · Code license](LICENSE)
 
@@ -27,7 +27,7 @@ Apple Silicon · macOS 14+ · 原生 Mac 应用 / Native macOS app
 ## 开始使用 / Get started
 
 1. 在「系统设置 → 墙纸」中下载喜欢的航拍视频。<br>Download your favorite aerial videos in **System Settings → Wallpaper**.
-2. [下载应用压缩包](https://github.com/channelchoi/aerial-cinema/releases/latest)，解压后将「航拍影院.app」放入「应用程序」。<br>[Download the app](https://github.com/channelchoi/aerial-cinema/releases/latest), unzip it, and move **航拍影院.app** to **Applications**.
+2. [下载应用压缩包](https://github.com/channelchoi/aerial-cinema/releases/latest)，解压后将「Channel's 心流.app」放入「应用程序」。<br>[Download the app](https://github.com/channelchoi/aerial-cinema/releases/latest), unzip it, and move **Channel's 心流.app** to **Applications**.
 3. 双击打开。视频会在所有显示器上静音、随机、循环播放。<br>Open the app. Your aerials play silently on every display in a continuous shuffled loop.
 4. 需要切回工作窗口时，按 **Command+Tab**；航拍继续播放。需要退出影院时，持续按住 **Esc 5 秒**。<br>Use **Command+Tab** to return to your work while the scenery keeps playing. To quit Aerial Cinema, **hold Esc for 5 seconds**.
 
@@ -66,9 +66,9 @@ Building requires an Apple Silicon Mac, macOS 14+, and Xcode Command Line Tools.
 ./build.sh
 ```
 
-输出为 `build/航拍影院.app`，使用本机临时签名，不自动覆盖已安装的应用。
+输出为 `build/Channel's 心流.app`，使用本机临时签名，不自动覆盖已安装的应用。
 
-The ad-hoc signed app is written to `build/航拍影院.app`. Building does not replace an installed copy.
+The ad-hoc signed app is written to `build/Channel's 心流.app`. Building does not replace an installed copy.
 
 ### 测试 / Tests
 

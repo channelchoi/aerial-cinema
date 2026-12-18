@@ -273,7 +273,7 @@ import IOKit.pwr_mgt
             self.apply(found)
             self.scanTask = nil
             guard !found.isEmpty else {
-                self.fail("没有找到可播放的已下载航拍视频。请先在系统设置的墙纸中完成航拍视频下载，再打开航拍影院。")
+                self.fail("没有找到可播放的已下载航拍视频。请先在系统设置的墙纸中完成航拍视频下载，再打开Channel's 心流。")
                 return
             }
             self.advance()
@@ -337,7 +337,7 @@ import IOKit.pwr_mgt
             window.level = .normal
             window.animationBehavior = .none
             window.isMovable = false
-            window.title = "航拍影院"
+            window.title = "Channel's 心流"
             let view = CinemaView(frame: NSRect(origin: .zero, size: screen.frame.size))
             window.contentView = view
             view.needsLayout = true
@@ -417,7 +417,7 @@ import IOKit.pwr_mgt
         }
         guard !sleeping, !suspended else { return }
         if busy {
-            if now > transitionDeadline { fail("视频准备超时。请稍后重新打开航拍影院。"); return }
+            if now > transitionDeadline { fail("视频准备超时。请稍后重新打开Channel's 心流。"); return }
             return
         }
         guard let current else { return }
@@ -606,7 +606,7 @@ import IOKit.pwr_mgt
     private func preventSleep() {
         guard !assertionActive else { return }
         assertionActive = IOPMAssertionCreateWithName(kIOPMAssertionTypePreventUserIdleDisplaySleep as CFString,
-            IOPMAssertionLevel(kIOPMAssertionLevelOn), "航拍影院正在播放" as CFString, &assertion) == kIOReturnSuccess
+            IOPMAssertionLevel(kIOPMAssertionLevelOn), "Channel's 心流正在播放" as CFString, &assertion) == kIOReturnSuccess
     }
     private func releaseSleep() {
         if assertionActive { IOPMAssertionRelease(assertion); assertionActive = false }
@@ -629,7 +629,7 @@ import IOKit.pwr_mgt
     private func fail(_ message: String) {
         guard !quitting else { return }
         quitting = true; trace("ERROR \(message)"); cleanup()
-        let alert = NSAlert(); alert.messageText = "航拍影院暂时无法播放"
+        let alert = NSAlert(); alert.messageText = "Channel's 心流暂时无法播放"
         alert.informativeText = message; alert.alertStyle = .warning; alert.addButton(withTitle: "好")
         NSApp.activate(ignoringOtherApps: true); alert.runModal(); NSApp.terminate(nil)
     }

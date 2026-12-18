@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "${0:A:h}"
 mkdir -p build
-output='build/航拍影院.app'
+output="build/Channel's 心流.app"
 if [[ "${1:-}" == '--qa' ]]; then output='qa/航拍影院测试.app'; fi
 mkdir -p "$output/Contents/MacOS" "$output/Contents/Resources"
 flags=()
